@@ -19,3 +19,6 @@ Python, pandas, matplotlib, Google Colab
 
 ## Notebook
 `ClinVar_HBB_analysis.ipynb`
+
+## Note
+'This code was generated with assistance from Claude AI'
